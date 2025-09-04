@@ -1,0 +1,27 @@
+/* body{
+    background-color: blue;
+} */
+
+header{
+    /* border: .3rem double grey; */
+    /* border-color: black;
+    border-style: double;
+    border-width: .3rem; */
+    /* border-top-width: .3rem;
+    border-top-style: double;
+    border-top-color: grey;
+    border-right-color: yellow;
+    border-right-style: groove;
+    border-right-width: .3rem; */
+    /* border-image: repeat(grey 30%); */
+    /* background: url('https://www.saydotech.com/img/assets/prof.jpg') no-repeat center; */
+    /* background-image: url('https://www.saydotech.com/img/assets/prof.jpg');
+    background-size: cover;
+    background-repeat: repeat-y; */
+    /* background: linear-gradient(to bottom, blue 20%, green 70%, yellow 10%); */
+    /* background: radial-gradient(circle, blue 30%, green 20%, yellow 30%); */
+    background:
+           linear-gradient(to bottom, rgba(0,0,255,.5), rgba(0,255,0,.5), rgba(255,255,0,.5)),
+           conic-gradient(blue, green, yellow, blue);
+    background-blend-mode: difference;
+}
