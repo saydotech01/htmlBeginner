@@ -1,0 +1,80 @@
+*{
+    border:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    background-color: hsl(200, 86%, 34%);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    border:.2rem ridge grey;
+    flex-wrap: wrap;
+    width:50%;
+    /* flex-direction: column-reverse; */
+    /* width:50vw */
+}
+
+.container>div{
+    /* background-color: hsl(200, 86%, 74%); */
+    border: 2px solid hsl(200, 86%, 54%);
+    /* margin-top: 2rem;
+    margin-bottom: 8rem;
+    margin-right:10rem ;
+    margin-left: 4rem; */
+    /* margin:4rem; */
+    padding: .8rem;
+    /* margin:2rem 4rem 8rem 10rem; */
+    /* width:50%;  */
+}
+.one{
+    background-color: blue;
+    color:aliceblue;  
+    /* flex-grow: 12;   */
+    /* flex: 12; */
+    order:7
+    
+}
+.one:hover{
+    background-color: red; 
+}
+.two{
+    background-color: green;
+    color:aliceblue; 
+    flex:17;  
+    order:4; 
+    /* flex-shrink: 2; */ 
+    /* flex-basis: 200px; */
+}
+.two:hover{
+    background-color: yellow; 
+}       
+.three{
+    background-color: purple;
+    color:aliceblue;    
+    flex:3
+}
+.three:hover{       
+    background-color: pink; 
+}                       
+.four{
+    background-color: orange;
+    color:aliceblue;    
+}   
+.four:hover{       
+    background-color: brown; 
+}
+.container > div:hover{
+    transform: scale(1.2);
+    transition: all 2s ease-in-out;       
+}
+.twenty{
+    flex:10
+}

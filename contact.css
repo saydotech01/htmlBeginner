@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background: url("contactbg.jpg") no-repeat;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container>form{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: larger;
+    text-align: center;
+    border:.2rem ridge red;
+    border-top-right-radius: 8%;
+    border-top-left-radius: 8%;
+    border-bottom-right-radius: 8%;
+    border-bottom-left-radius: 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: white;
+    /* margin-bottom: 4rem; */
+    /* height:50%; */
+    /* width: 50%;
+    margin: 0 auto */
+}
+h3{
+    /* border:.2rem solid sandybrown; */
+    text-decoration: underline;
+    margin: 1rem;
+}
+.second{
+    /* border:.2rem solid yellow; */
+    margin-bottom: 1rem;
+}
+
+.second>select, 
+.second>input[type="text"],
+.third>input[type="text"],
+.fourth>input[type="email"],
+.fifth>input[type="password"],
+.sixth>input[type="submit"], .sixth>input[type="reset"]{
+    height:2rem;
+    outline: none;
+    padding:.5rem;
+    /* color: blue; */
+}
+.third{
+    /* border:.2rem solid green; */
+    margin-bottom: .5rem;
+}
+.fourth>input[type="email"]{
+    width:100%;
+}
+.fourth{
+    /* border:.2rem solid grey; */
+    margin-bottom: .5rem;
+}
+.fifth{
+    /* border:.2rem solid blue; */
+}
+.sixth{
+    /* border:.2rem solid purple; */
+    margin-top: .5rem;
+}
+.seventh{
+    /* border:.2rem solid coral; */
+}
+
+@media(width <= 412px){
+    .container{
+        background: red;
+        
+    }
+    .fourth>input[type="email"]{
+        width:55%;
+    }
+    .second{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .container>form{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        background-color: white;
+        /* margin-bottom: 4rem; */
+        /* height:50%; */
+        /* width: 50%;
+        margin: 0 auto */
+    }
+}

@@ -3,7 +3,9 @@
 } */
 
 header{
-    /* border: .3rem double grey; */
+    border: .3rem double grey;
+    display:flex;
+    justify-content: space-between;
     /* border-color: black;
     border-style: double;
     border-width: .3rem; */
@@ -20,8 +22,14 @@ header{
     background-repeat: repeat-y; */
     /* background: linear-gradient(to bottom, blue 20%, green 70%, yellow 10%); */
     /* background: radial-gradient(circle, blue 30%, green 20%, yellow 30%); */
-    background:
+    /* background:
            linear-gradient(to bottom, rgba(0,0,255,.5), rgba(0,255,0,.5), rgba(255,255,0,.5)),
            conic-gradient(blue, green, yellow, blue);
-    background-blend-mode: difference;
+    background-blend-mode: difference; */
+}
+figure{
+    border:.2rem solid yellow;
+}
+nav{
+    border: .3rem dashed grey; 
 }
